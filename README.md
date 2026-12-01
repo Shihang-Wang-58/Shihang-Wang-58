@@ -8,6 +8,8 @@
 
 如对项目有任何问题，欢迎邮件联系！
 
+点点免费小star，给我大大的鼓励！
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shihang-wang-58&show_icons=true&theme=radical)
 
 
